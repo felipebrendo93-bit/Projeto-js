@@ -1,1 +1,1 @@
-Olá, sejam vem vindos! Esse é projeto 00 BackEnd JavaScript.
+Olá, sejam vem vindos! Projeto 00 BackEnd JavaScript.
